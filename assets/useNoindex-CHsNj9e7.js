@@ -1,0 +1,1 @@
+import{B as e,N as t,S as n}from"./runtime-core.esm-bundler-DogrDCTG.js";function r(r=!0){let i=document.querySelector(`meta[name="robots"]`);i||(i=document.createElement(`meta`),i.name=`robots`,document.head.appendChild(i));let a=i,o=a.content||`index, follow`;t(()=>{a.content=e(r)?`noindex`:o}),n(()=>{a.content=o})}export{r as t};
