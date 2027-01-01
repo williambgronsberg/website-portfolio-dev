@@ -1,0 +1,1 @@
+import{I as e,X as t,w as n}from"./runtime-core.esm-bundler-D6bvyavo.js";function r(r=!0){let i=document.querySelector(`meta[name="robots"]`);i||(i=document.createElement(`meta`),i.name=`robots`,document.head.appendChild(i));let a=i,o=a.content||`index, follow`;e(()=>{a.content=t(r)?`noindex`:o}),n(()=>{a.content=o})}export{r as t};
